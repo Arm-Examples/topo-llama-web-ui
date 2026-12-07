@@ -57,10 +57,7 @@ x-topo:
         model.format: gguf
     TARGET_MEMORY_KIB:
       description: Total target memory in KiB; populated by configure --target.
-      source:
-        provider: topo.memory
-        group: system-memory
-        fact: memory.total
+      source: target.memory.total
     CONTEXT_LENGTH:
       description: Context tokens for both memory estimation and inference (default 4096).
       example: "4096"
